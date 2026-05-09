@@ -1,0 +1,61 @@
+/* responsive.css */
+
+/* Tablet & Mobile Breakpoint */
+@media (max-width: 850px) {
+    body {  
+        grid-template-columns: 1fr;
+        grid-template-rows: auto auto 1fr;
+    }
+
+    #navLinks-container ul {
+        padding-bottom: 20px;
+    }
+
+    aside {
+        grid-column: 1/2;
+        grid-row: 2/3;
+        border-right: none;
+        border-bottom: 4px solid #D9D9D9;
+
+    }
+
+    header {
+        grid-column : 1/2 ;
+        grid-row : 1/2;
+    }
+
+    main {
+        grid-column: 1/2;
+        grid-row: 3/4;
+    }
+
+    /* The Table-to-Card Flip */
+    #taskList table, 
+    #taskList tr, 
+    #taskList td {
+        display: block;
+        width: 100% !important;
+    }
+
+    #taskList tr {
+        margin-bottom: 20px;
+        border: 1px solid #97b5aa;
+        padding: 15px;
+        border-radius: 12px;
+    }
+
+    /* Input Section adjustment */
+    #addTaskInput {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+    
+    #addTaskButton {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    #taskInput {
+        flex-direction: column;
+    }
+}
